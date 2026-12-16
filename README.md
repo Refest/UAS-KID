@@ -6,9 +6,9 @@ Repositori ini berisi implementasi proyek UAS mata kuliah **Keamanan dan Integri
 
 - **Kelompok:** 10
 - **Anggota kelompok:**
-  - TODO — M. Haekal Fallah Ar-rahma / 25031554061
-  - TODO — Muhammad Refi Setyawan / 25031554159
-  - TODO — Arya Bima Nugraha / 25031554238
+  - M. Haekal Fallah Ar-rahma / 25031554061
+  - Muhammad Refi Setyawan / 25031554159
+  - Arya Bima Nugraha / 25031554238
 
 Lengkapi daftar anggota sebelum repositori dipublikasikan.
 
@@ -21,7 +21,7 @@ uas-kid-kelompok-10/
 ├── UAS_KID_Notebook_Kelompok_10.ipynb
 ├── kunci/
 │   ├── kunci_publik_Kelompok_10.pem
-│   └── kunci_publik_openpgp_Kelompok_10.asc   # ditambahkan setelah ekspor Kleopatra
+│   └── Kunci publik OpenPGP_Kel10.asc # ditambahkan setelah ekspor Kleopatra
 ├── data_uji/
 │   ├── surat.txt
 │   ├── surat.txt.sig
