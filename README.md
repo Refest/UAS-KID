@@ -81,7 +81,6 @@ Fingerprint yang diberikan oleh kelompok:
 724FF1DF3A25444C6387DE3FA6FF2626971982F5
 ```
 
-Fingerprint ini belum diverifikasi terhadap file sertifikat OpenPGP `.asc`. Setelah file diekspor dari Kleopatra, cocokkan fingerprint pada detail sertifikat dengan nilai di atas sebelum mengunggahnya.
 
 ## Ringkasan hasil pada output notebook terbaru
 
@@ -142,7 +141,3 @@ Jangan pernah mengunggah:
 - Laporan plaintext yang belum dienkripsi.
 
 Repositori hanya memuat kunci publik. `.gitignore` sengaja tidak mengabaikan seluruh ekstensi `.pem` atau `.asc`, karena file kunci publik dengan ekstensi tersebut memang boleh dipublikasikan.
-
-## Penggunaan AI
-
-TODO — Cantumkan penggunaan bantuan AI sesuai aturan dosen dan kontribusi aktual kelompok, jika diwajibkan.
